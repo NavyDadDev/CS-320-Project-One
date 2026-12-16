@@ -1,0 +1,77 @@
+Summary 
+
+Unit Testing Approach 
+
+For the Contact feature, I created JUnit tests that validated contact IDs, first names, last names, phone numbers, and addresses. I tested both valid and invalid inputs to ensure the Contact class enforced all stated requirements. I also tested update methods to verify that contact information could be modified correctly. 
+
+For the Task feature, I used a similar approach by testing task IDs, names, and descriptions against their required constraints. The tests verified that valid tasks were created successfully, and that invalid values generated exceptions. 
+
+For the Appointment feature, I tested appointment IDs, appointment dates, and descriptions. Special attention was given to validating that appointment dates could not be in the past because this was a critical requirement of the application. 
+
+Alignment to Requirements 
+
+My testing approach was directly aligned with the software requirements because every requirement was represented by one or more test cases. For example, the Contact service required contact IDs to be unique and no longer than 10 characters. Corresponding JUnit tests verified both valid IDs and invalid IDs that exceeded the length limit. Similar tests were written for phone numbers, addresses, task descriptions, and appointment dates. 
+
+By creating tests around each requirement, I was able to confirm that the software behaved exactly as specified. The tests acted as measurable evidence that the requirements had been implemented correctly. 
+
+Effectiveness of JUnit Tests 
+
+The effectiveness of my JUnit tests was demonstrated through coverage results and successful execution of all tests. Unit testing is designed to validate individual software components and help identify defects early in development (JUnit Team, n.d.). 
+
+ 
+
+In addition, all 62 tests passed successfully. This indicates that the classes performed as expected across a variety of scenarios and provided confidence that the software met customer requirements. 
+
+Reflection 
+
+Testing Techniques 
+
+Techniques Used 
+
+The primary testing technique used in this project was unit testing. Unit testing focuses on validating individual components independently from the rest of the application. 
+
+I also employed boundary value testing. For example, I tested values that were exactly at the maximum allowed length and values that exceeded the limit by one character. This helped identify validation issues that frequently occur around requirement boundaries. 
+
+Exception testing was another technique used throughout the project. These tests verified that invalid data generated appropriate errors rather than allowing incorrect information into the system. 
+
+Techniques Not Used 
+
+One testing technique not used was integration testing. Integration testing evaluates how multiple components interact with one another after unit testing is complete. 
+
+System testing was also not used. System testing evaluates the complete application in a production-like environment. 
+
+Performance testing was not performed because the project requirements focused primarily on data validation and functional correctness rather than system speed and scalability. 
+
+Uses and Implications 
+
+Unit testing is most useful during development because it allows developers to identify defects early. 
+
+Integration testing becomes more important when multiple services communicate with one another, such as databases, APIs, or external applications. 
+
+System testing is valuable before deployment because it validates overall application behavior from an end-user perspective. 
+
+Performance testing is essential in environments with high transaction volumes, such as banking systems, e-commerce platforms, or healthcare applications, where responsiveness and scalability are critical. 
+
+ 
+
+Mindset 
+
+Caution 
+
+I approached testing with caution because a single defect in validation logic could allow invalid data to enter the system. For example, overlooking phone number validation could allow contacts with incomplete information to be stored. Similarly, failing to validate appointment dates could result in appointments being scheduled in the past. 
+
+Understanding the relationships between classes and services was important because defects in one area could affect overall application reliability. 
+
+Bias 
+
+I attempted to limit bias by testing both expected and unexpected inputs rather than assuming my code would work correctly. As a developer, it is easy to focus on scenarios that should succeed while overlooking situations that may fail. 
+
+If I were responsible for testing my own production software, bias would remain a concern because developers often know how a feature is intended to work and may unconsciously avoid testing unusual inputs. Using structured requirements and writing negative test cases helps reduce this risk. 
+
+Discipline 
+
+Discipline is essential in software engineering because shortcuts in development or testing often create technical debt. Consistent testing and verification practices help improve software quality and long-term maintainability (IEEE Computer Society, 2021). 
+
+Throughout this project, I maintained discipline by testing every requirement rather than only the major features. This approach improves software reliability and reduces maintenance costs. 
+
+In my future career, I plan to avoid technical debt by following coding standards, writing comprehensive tests, reviewing code carefully, and addressing defects early rather than postponing them. Consistent testing and documentation will help ensure software quality throughout the development lifecycle.
