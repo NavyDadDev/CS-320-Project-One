@@ -1,2 +1,9 @@
 # CS-320-Project-One
 .
+
+How can I ensure that my code, program, or software is functional and secure?
+I ensure my software is functional by thoroughly testing it against the requirements and verifying that each feature behaves as expected. In this course, I used JUnit tests to validate that my classes and methods worked correctly and to catch errors early in development. I also learned that security begins with proper input validation and enforcing requirements such as field length limits and preventing invalid data from being stored. Combining testing with secure coding practices helps create software that is both reliable and protected from common issues.
+How do I interpret user needs and incorporate them into a program?
+I start by reviewing the requirements and identifying what the user needs the software to accomplish. From there, I translate those requirements into specific features, methods, and validation rules. During the Contact Service project, I used the requirements to determine how contact information should be stored, updated, and protected from invalid input. By focusing on the intended use of the software, I can ensure that the final product meets the user's expectations and solves the problem it was designed to address.
+How do I approach designing software?
+I approach software design by first understanding the requirements and then breaking the program into smaller, manageable components. I consider how different classes and methods will interact and organize the code so that each part has a clear responsibility. Throughout this course, I learned the importance of planning before coding, creating maintainable designs, and using testing to verify that the completed software meets its requirements. This approach makes development more efficient and results in code that is easier to understand, maintain, and expand.
